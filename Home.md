@@ -17,3 +17,7 @@ resulta... disgrasya
 Alam natin na ang Kaharian ng Diyos lang ang solusyon sa mga problema na tao sa ngayon. At makikita natin iyan sa Daniel 7:14, magandang basahin natin 
 iyan. Daniel 7:14 "...".
 
+
+
+Ayaw nating madisgrasya ang ating katapatan sa ating Diyos na Jehovah.
+Kaya suriin natin ang ating sarili kung kanino tayo, kanino kayo o kanino ka kumakampi.

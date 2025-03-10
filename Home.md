@@ -18,6 +18,6 @@ Alam natin na ang Kaharian ng Diyos lang ang solusyon sa mga problema na tao sa 
 iyan. Daniel 7:14 "...".
 
 
-
+Proud sa inyo
 Ayaw nating madisgrasya ang ating katapatan sa ating Diyos na Jehovah.
 Nang sa ganun ay makakasiguro tayo na tunay na maninindigan sa ating ating katapatan sa kaharian. 

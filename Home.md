@@ -20,4 +20,4 @@ iyan. Daniel 7:14 "...".
 
 
 Ayaw nating madisgrasya ang ating katapatan sa ating Diyos na Jehovah.
-Kaya suriin natin ang ating sarili kung kanino tayo, kanino kayo o kanino ka kumakampi.
+Nang sa ganun ay makakasiguro tayo na tunay na maninindigan sa ating ating katapatan sa kaharian. 

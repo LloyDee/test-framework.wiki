@@ -1,5 +1,5 @@
 Welcome to the test-framework wiki!
-Kanino tayo kumakampi? Kanino kayo kumakampi, o gawin nating personal kanino ka kumakampi? Sa gobyerno ba ng tao o sa kaharian ng ating Diyos na Jehovah?
+Kanino kayo kumakampi, o gawin nating personal kanino ka kumakampi? Sa gobyerno ba ng tao o sa kaharian ng ating Diyos na Jehovah?
 Of course sabihin natin na walang iba kundi sa ating Diyos na Jehovah.
 Well, paano kung napapaharap tayo sa mga pangigipit na pwedeng humamon at sumubok na ating katapatan?
 Marahil ito man ay sa paaralan, trabaho, ng ating kalagayan o maging sa loob ng tahanan? 

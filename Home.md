@@ -9,5 +9,11 @@ Kapag tinanong ka.... Ano kaya ang sasabihin mo? Ano kaya ang nasa isip, ano kay
 Pero sa panahon na dumating ang mga problema, - binibigay nila ang kanilang katapatan sa sanlibutan, minsan pa nga ang buhay nila para kampihan ang gobyerno ng tao, ang bayan na kanilang kinalakihan.
 --Ang iba naman ay hindi naniniwala sa Diyos o sa Bibliya mismo kaya nila tinatanggihan ang inialok nating pangako at pag-asa mula sa kaharian ng Diyos na Jehovah.
 --At mismo ang mga tagapamahala sa mundo, ang gobyreno ng tao ay hindi nila kinilala ang pinili ng Diyos bilang Hari na namamahala sa ngayon.
-
+kaayon iyan sa 1 Corinto 2:14 - na hindi tinatanngap ng taong pisikal ang mga bagay na mula sa espiritu ng Diyos... At iyan ang tingin ng sanlibutan sa Kaharian ng Diyos.
+Pero kumusta tayo? 
+Oo alam natin na talagang nakakahigit ang Kaharian ng Diyos against sa anumang gobyerno ng tao dito sa lupa.
+Maraming taon, maraming panahon, at iba't ibang uri ng gobyreno ang sinubok ng tao andiyan yung demokrasya, aristokrsya, oligarsya pero alam natin ang
+resulta... disgrasya
+Alam natin na ang Kaharian ng Diyos lang ang solusyon sa mga problema na tao sa ngayon. At makikita natin iyan sa Daniel 7:14, magandang basahin natin 
+iyan. Daniel 7:14 "...".
 
